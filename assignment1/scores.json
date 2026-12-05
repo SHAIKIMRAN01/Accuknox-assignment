@@ -1,0 +1,12 @@
+[
+  {"name": "Asha", "subject": "Maths", "score": 88},
+  {"name": "Asha", "subject": "Science", "score": 92},
+  {"name": "Ravi", "subject": "Maths", "score": 74},
+  {"name": "Ravi", "subject": "Science", "score": 81},
+  {"name": "Kiran", "subject": "Maths", "score": 95},
+  {"name": "Kiran", "subject": "Science", "score": 89},
+  {"name": "Meena", "subject": "Maths", "score": 62},
+  {"name": "Meena", "subject": "Science", "score": 70},
+  {"name": "Arjun", "subject": "Maths", "score": 79},
+  {"name": "Arjun", "subject": "Science", "score": 85}
+]
